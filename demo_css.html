@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width" />
+  <title>Demo CSS Basics — P5</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <ul>
+      <li><a href="#selector">Selector</a></li>
+      <li><a href="#color">Color</a></li>
+      <li><a href="#font">Font</a></li>
+      <li><a href="#background">Background</a></li>
+      <li><a href="#boxmodel">Box Model</a></li>
+      <li><a href="#border">Border</a></li>
+      <li><a href="#spacing">Spacing</a></li>
+      <li><a href="#specificity">Specificity</a></li>
+      <li><a href="#images">Images</a></li>
+      <li><a href="#external">External CSS</a></li>
+    </ul>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <header class="page-header">
+    <h1>CSS Basics — Demo Lengkap</h1>
+    <p>Web Client Development · P5 · Semua materi dalam satu halaman</p>
+  </header>
+
+  <main>
+
+    <!-- ================================================ -->
+    <!-- 1. SELECTOR                                       -->
+    <!-- ================================================ -->
+    <section id="selector">
+      <div class="section-label">Bagian 1</div>
+      <h2>Selector</h2>
+      <p class="section-desc">Element selector, class selector, dan ID selector</p>
+
+      <div class="demo-card">
+        <h3>Element Selector — menarget semua tag yang sama</h3>
+        <!-- p.elem-demo diatur di CSS dengan: p.elem-demo { color: #1E2761; } -->
+        <p class="elem-demo">Ini paragraf pertama — warnanya diatur oleh element selector.</p>
+        <p class="elem-demo">Ini paragraf kedua — style yang sama tanpa nulis ulang.</p>
+        <p class="elem-demo">Ini paragraf ketiga — satu aturan CSS, berlaku ke semua.</p>
+      </div>
+
+      <div class="demo-card">
+        <h3>Class Selector — .nama, bisa dipakai berulang di banyak elemen</h3>
+        <p>Kata <span class="highlight">penting</span> bisa di-highlight di mana saja.</p>
+        <p>Bahkan di kalimat lain, <span class="highlight">class yang sama</span> bisa dipakai.</p>
+        <p>
+          <span class="badge">Default</span>
+          <span class="badge badge-green">Sukses</span>
+          <span class="badge badge-red">Error</span>
+        </p>
+      </div>
+
+      <div class="demo-card">
+        <h3>ID Selector — #nama, unik dalam satu halaman</h3>
+        <!-- #special-box diatur di CSS: hanya elemen ini yang dapat style ini -->
+        <div id="special-box">
+          Saya punya ID "special-box" — hanya ada satu di halaman ini.
+          ID selector paling kuat di antara ketiga jenis selector biasa.
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================ -->
+    <!-- 2. COLOR                                          -->
+    <!-- ================================================ -->
+    <section id="color">
+      <div class="section-label">Bagian 2</div>
+      <h2>Color</h2>
+      <p class="section-desc">Tiga cara menulis warna di CSS: HEX, rgb(), dan nama warna</p>
+
+      <div class="demo-card">
+        <h3>Warna Teks — property: color</h3>
+        <p style="color: #1E2761;">color: #1E2761 — hex navy</p>
+        <p style="color: #C44545;">color: #C44545 — hex merah</p>
+        <p style="color: #5EA854;">color: #5EA854 — hex hijau</p>
+        <p style="color: rgb(242, 201, 76);">color: rgb(242, 201, 76) — kuning dengan rgb()</p>
+        <p style="color: steelblue;">color: steelblue — nama warna CSS</p>
+        <p style="color: rgba(30, 39, 97, 0.4);">color: rgba(30, 39, 97, 0.4) — navy transparan 40%</p>
+      </div>
+
+      <div class="demo-card">
+        <h3>Swatch — perbandingan visual</h3>
+        <div class="color-grid">
+          <div class="color-swatch" style="background-color: #1E2761; color: #FFFFFF;">#1E2761 navy</div>
+          <div class="color-swatch" style="background-color: #CADCFC; color: #1E2761;">#CADCFC ice blue</div>
+          <div class="color-swatch" style="background-color: #F2C94C; color: #1E2761;">#F2C94C kuning</div>
+          <div class="color-swatch" style="background-color: #5EA854; color: #FFFFFF;">#5EA854 hijau</div>
+          <div class="color-swatch" style="background-color: #C44545; color: #FFFFFF;">#C44545 merah</div>
+          <div class="color-swatch" style="background-color: #0F1535; color: #CADCFC;">#0F1535 ink</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================ -->
+    <!-- 3. FONT                                           -->
+    <!-- ================================================ -->
+    <section id="font">
+      <div class="section-label">Bagian 3</div>
+      <h2>Font</h2>
+      <p class="section-desc">font-family, font-size, font-weight, font-style</p>
+
+      <div class="demo-card">
+        <h3>font-family</h3>
+        <p class="font-demo-custom">CustomFont (font1.ttf)</p>
+        <p class="font-demo-arial">Arial — font-family: Arial, sans-serif</p>
+        <p class="font-demo-georgia">Georgia — font-family: Georgia, serif</p>
+        <p class="font-demo-mono">Courier New — font-family: 'Courier New', monospace</p>
+      </div>
+
+      <div class="demo-card">
+        <h3>font-size — px, rem, em</h3>
+        <p class="size-10">font-size: 10px — sangat kecil</p>
+        <p class="size-14">font-size: 14px — caption / label</p>
+        <p class="size-18">font-size: 18px — body besar</p>
+        <p class="size-24">font-size: 24px — subheading</p>
+        <p class="size-32">font-size: 32px — heading</p>
+        <p style="font-size: 1rem;">font-size: 1rem — relatif ke root (= 16px default)</p>
+        <p style="font-size: 1.5em;">font-size: 1.5em — 1.5× dari parent</p>
+      </div>
+
+      <div class="demo-card">
+        <h3>font-weight</h3>
+        <p class="fw-300" style="font-size: 18px;">font-weight: 300 — light</p>
+        <p class="fw-400" style="font-size: 18px;">font-weight: 400 — normal (default)</p>
+        <p class="fw-700" style="font-size: 18px;">font-weight: 700 — bold</p>
+        <p class="fw-900" style="font-size: 18px;">font-weight: 900 — black</p>
+      </div>
+
+      <div class="demo-card">
+        <h3>font-style &amp; text-decoration</h3>
+        <p style="font-style: normal; font-size: 16px;">font-style: normal</p>
+        <p style="font-style: italic; font-size: 16px;">font-style: italic — miring</p>
+        <p style="text-decoration: underline; font-size: 16px;">text-decoration: underline</p>
+        <p style="text-decoration: line-through; font-size: 16px;">text-decoration: line-through</p>
+        <p style="text-decoration: none; font-size: 16px;">text-decoration: none — menghapus dekorasi</p>
+        <p style="text-align: left; font-size: 16px; background-color: #F6F8FE; padding: 6px;">text-align: left (default)</p>
+        <p style="text-align: center; font-size: 16px; background-color: #F6F8FE; padding: 6px;">text-align: center</p>
+        <p style="text-align: right; font-size: 16px; background-color: #F6F8FE; padding: 6px;">text-align: right</p>
+      </div>
+    </section>
+
+    <!-- ================================================ -->
+    <!-- 4. BACKGROUND                                     -->
+    <!-- ================================================ -->
+    <section id="background">
+      <div class="section-label">Bagian 4</div>
+      <h2>Background</h2>
+      <p class="section-desc">background-color dan opacity</p>
+
+      <div class="demo-card">
+        <h3>background-color</h3>
+        <div class="bg-demo" style="background-color: #CADCFC; color: #1E2761;">background-color: #CADCFC — ice blue</div>
+        <div class="bg-demo" style="background-color: #F2C94C; color: #0F1535;">background-color: #F2C94C — kuning</div>
+        <div class="bg-demo" style="background-color: #1E2761; color: #FFFFFF;">background-color: #1E2761 — navy + teks putih</div>
+        <div class="bg-demo" style="background-color: #5EA854; color: #FFFFFF;">background-color: #5EA854 — hijau</div>
+        <div class="bg-demo" style="background-color: transparent; border: 1px dashed #5A6182; color: #5A6182;">background-color: transparent</div>
+      </div>
+
+      <div class="demo-card">
+        <h3>opacity — transparansi seluruh elemen (0 = tak tampak, 1 = penuh)</h3>
+        <div style="display: flex; gap: 12px; flex-wrap: wrap; align-items: center;">
+          <div style="background-color: #1E2761; color: white; padding: 14px 18px; opacity: 1.0; border-radius: 4px; font-size: 13px;">opacity: 1.0</div>
+          <div style="background-color: #1E2761; color: white; padding: 14px 18px; opacity: 0.7; border-radius: 4px; font-size: 13px;">opacity: 0.7</div>
+          <div style="background-color: #1E2761; color: white; padding: 14px 18px; opacity: 0.4; border-radius: 4px; font-size: 13px;">opacity: 0.4</div>
+          <div style="background-color: #1E2761; color: white; padding: 14px 18px; opacity: 0.15; border-radius: 4px; font-size: 13px;">opacity: 0.15</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================ -->
+    <!-- 5. BOX MODEL                                      -->
+    <!-- ================================================ -->
+    <section id="boxmodel">
+      <div class="section-label">Bagian 5</div>
+      <h2>Box Model</h2>
+      <p class="section-desc">Content · Padding · Border · Margin — berlapis dari dalam ke luar</p>
+
+      <div class="demo-card">
+        <h3>Diagram berlapis — tiap warna = satu layer</h3>
+        <div class="box-margin">
+          <p class="box-label" style="color: #D97706;">margin — ruang luar (kuning)</p>
+          <div class="box-border">
+            <p class="box-label" style="color: #D97706;">border — garis (oranye)</p>
+            <div class="box-padding">
+              <p class="box-label" style="color: #5EA854;">padding — ruang dalam (hijau)</p>
+              <div class="box-content">
+                content — isi asli elemen (biru)
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-card">
+        <h3>Efek padding vs margin — perhatikan bedanya</h3>
+        <div style="background-color: #EEF3FF; padding: 12px;">
+          <div style="background-color: #CADCFC; padding: 4px; color: #1E2761; font-size: 13px; font-family: monospace; margin-bottom: 10px;">padding: 4px — rapat</div>
+          <div style="background-color: #CADCFC; padding: 20px; color: #1E2761; font-size: 13px; font-family: monospace; margin-bottom: 10px;">padding: 20px — lega</div>
+          <div style="background-color: #CADCFC; padding: 8px 32px; color: #1E2761; font-size: 13px; font-family: monospace;">padding: 8px 32px — pendek tapi lebar</div>
+        </div>
+      </div>
+
+      <div class="demo-card">
+        <h3>margin — jarak antar elemen</h3>
+        <div style="background-color: #F6F8FE; padding: 4px;">
+          <div style="background-color: #1E2761; color: white; padding: 10px 16px; font-size: 13px; font-family: monospace; margin: 4px;">margin: 4px</div>
+          <div style="background-color: #1E2761; color: white; padding: 10px 16px; font-size: 13px; font-family: monospace; margin: 20px;">margin: 20px</div>
+          <div style="background-color: #1E2761; color: white; padding: 10px 16px; font-size: 13px; font-family: monospace; margin: 4px auto; width: 200px;">margin: 4px auto (tengah)</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================ -->
+    <!-- 6. BORDER                                         -->
+    <!-- ================================================ -->
+    <section id="border">
+      <div class="section-label">Bagian 6</div>
+      <h2>Border &amp; Border-Radius</h2>
+      <p class="section-desc">Berbagai style border dan efek border-radius</p>
+
+      <div class="demo-card">
+        <h3>Border styles</h3>
+        <div class="border-row">
+          <div class="border-demo b-solid">border: 2px solid</div>
+          <div class="border-demo b-dashed">border: 2px dashed</div>
+          <div class="border-demo b-dotted">border: 2px dotted</div>
+          <div class="border-demo b-thick">border: 6px solid yellow</div>
+        </div>
+        <div class="border-row">
+          <div class="border-demo b-left">border-left saja</div>
+          <div class="border-demo b-top">border-top saja</div>
+        </div>
+      </div>
+
+      <div class="demo-card">
+        <h3>Border-radius</h3>
+        <div class="border-row" style="align-items: center;">
+          <div class="border-demo b-solid" style="border-radius: 0;">radius: 0</div>
+          <div class="border-demo b-solid" style="border-radius: 6px;">radius: 6px</div>
+          <div class="border-demo b-solid" style="border-radius: 16px;">radius: 16px</div>
+          <div class="border-demo b-solid" style="border-radius: 50px;">radius: 50px pill</div>
+          <div class="border-demo b-solid" style="border-radius: 50%; width: 90px; height: 90px; display: flex; align-items: center; justify-content: center; text-align: center;">50% lingkaran</div>
+        </div>
+      </div>
+
+      <div class="demo-card">
+        <h3>width &amp; height</h3>
+        <div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end;">
+          <div style="background-color: #CADCFC; border: 1px solid #1E2761; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; font-size: 11px; text-align: center; font-family: monospace;">60×60</div>
+          <div style="background-color: #CADCFC; border: 1px solid #1E2761; width: 120px; height: 80px; display: flex; align-items: center; justify-content: center; font-size: 11px; text-align: center; font-family: monospace;">120×80</div>
+          <div style="background-color: #CADCFC; border: 1px solid #1E2761; width: 200px; height: 50px; display: flex; align-items: center; justify-content: center; font-size: 11px; text-align: center; font-family: monospace;">200×50</div>
+          <div style="background-color: #CADCFC; border: 1px solid #1E2761; width: 100%; height: 40px; display: flex; align-items: center; justify-content: center; font-size: 11px; text-align: center; font-family: monospace;">width: 100%</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================ -->
+    <!-- 7. SPACING (PADDING & MARGIN SHORTHAND)           -->
+    <!-- ================================================ -->
+    <section id="spacing">
+      <div class="section-label">Bagian 7</div>
+      <h2>Spacing Shorthand</h2>
+      <p class="section-desc">Cara singkat nulis padding dan margin</p>
+
+      <div class="demo-card">
+        <h3>Shorthand rules</h3>
+        <div style="display: flex; flex-direction: column; gap: 10px;">
+          <div class="spacing-demo-wrap">
+            <div class="spacing-demo" style="padding: 20px;">padding: 20px — semua sisi sama</div>
+          </div>
+          <div class="spacing-demo-wrap">
+            <div class="spacing-demo" style="padding: 8px 32px;">padding: 8px 32px — atas-bawah 8px, kiri-kanan 32px</div>
+          </div>
+          <div class="spacing-demo-wrap">
+            <div class="spacing-demo" style="padding: 4px 12px 20px 40px;">padding: 4px 12px 20px 40px — atas kanan bawah kiri (clockwise)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================ -->
+    <!-- 8. SPECIFICITY                                    -->
+    <!-- ================================================ -->
+    <section id="specificity">
+      <div class="section-label">Bagian 8</div>
+      <h2>Specificity</h2>
+      <p class="section-desc">Aturan mana yang menang saat ada konflik — piramida kekuatan selector</p>
+
+      <div class="demo-card">
+        <h3>Piramida specificity — dari terkuat ke terlemah</h3>
+        <div class="specificity-row">
+          <div class="spec-bar spec-inline">Inline style="" — skor 1,0,0,0</div>
+        </div>
+        <div class="specificity-row">
+          <div class="spec-bar spec-id">#id — skor 0,1,0,0</div>
+        </div>
+        <div class="specificity-row">
+          <div class="spec-bar spec-class">.class — skor 0,0,1,0</div>
+        </div>
+        <div class="specificity-row">
+          <div class="spec-bar spec-element">element — skor 0,0,0,1</div>
+        </div>
+      </div>
+
+      <div class="demo-card">
+        <h3>Contoh live — ID menang atas class</h3>
+        <!-- Di CSS: #specificity-target { color: #C44545 } — ID merah
+             Di CSS: .spec-class { color: #5EA854 } — class hijau
+             ID menang, jadi teks ini merah -->
+        <p id="specificity-target" class="spec-class" style="font-size: 18px; font-weight: bold;">
+          Teks ini punya ID dan class — ID menang, jadi warnanya merah.
+        </p>
+        <p style="font-size: 13px; color: #5A6182; margin-top: 10px; font-family: monospace;">
+          CSS: #specificity-target { color: red } vs .spec-class { color: green } → merah menang
+        </p>
+      </div>
+
+      <div class="demo-card">
+        <h3>Inline style mengalahkan segalanya</h3>
+        <!-- inline style warna biru, class mengatakan hijau, ID mengatakan merah -->
+        <p id="specificity-target" class="spec-class" style="color: #1E2761; font-size: 18px; font-weight: bold;">
+          Inline style menang — teks ini biru meski punya ID (merah) dan class (hijau).
+        </p>
+      </div>
+    </section>
+
+    <!-- ================================================ -->
+    <!-- 9. IMAGES                                         -->
+    <!-- ================================================ -->
+    <section id="images">
+      <div class="section-label">Bagian 9</div>
+      <h2>Gambar dengan CSS</h2>
+      <p class="section-desc">Mengatur ukuran, bentuk, opacity gambar lewat CSS</p>
+
+      <div class="demo-card">
+        <h3>Berbagai ukuran dan style</h3>
+        <div class="img-grid">
+          <div class="img-item">
+            <img src="img1.png" alt="Gambar 1 normal" class="img-normal" />
+            <span>width:200px height:150px<br>object-fit: cover</span>
+          </div>
+          <div class="img-item">
+            <img src="img2.png" alt="Gambar 2 kecil" class="img-small" />
+            <span>width:80px height:80px</span>
+          </div>
+          <div class="img-item">
+            <img src="img1.png" alt="Gambar 1 lingkaran" class="img-circle" />
+            <span>border-radius: 50%</span>
+          </div>
+          <div class="img-item">
+            <img src="img3.png" alt="Gambar 3 border" class="img-bordered" />
+            <span>border: 4px solid navy</span>
+          </div>
+          <div class="img-item">
+            <img src="img2.png" alt="Gambar 2 rounded" class="img-rounded" />
+            <span>border-radius: 16px</span>
+          </div>
+          <div class="img-item">
+            <img src="img3.png" alt="Gambar 3 faded" class="img-faded" />
+            <span>opacity: 0.4</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="demo-card">
+        <h3>width: 100% — gambar mengikuti lebar container</h3>
+        <img src="img1.png" alt="Gambar full width" style="width: 100%; height: auto; display: block; border-radius: 8px;" />
+        <p style="font-size: 12px; color: #5A6182; margin-top: 8px; font-family: monospace;">width: 100%; height: auto;</p>
+      </div>
+    </section>
+
+    <!-- ================================================ -->
+    <!-- 10. EXTERNAL CSS                                  -->
+    <!-- ================================================ -->
+    <section id="external">
+      <div class="section-label">Bagian 10</div>
+      <h2>External CSS</h2>
+      <p class="section-desc">Halaman ini sendiri adalah contoh external CSS — semua style ada di style.css</p>
+
+      <div class="demo-card">
+        <div class="ext-callout">
+          <p><strong>Halaman ini linked ke style.css via:</strong></p>
+          <p style="font-family: monospace; margin-top: 8px; font-size: 13px; color: #CADCFC;">
+            &lt;link rel="stylesheet" href="style.css" /&gt;
+          </p>
+          <p style="margin-top: 16px;">Tidak ada satu pun <strong>CSS besar</strong> yang ditulis di dalam file HTML ini — semua class, color, font, spacing, border, dan layout berasal dari <strong>style.css</strong>.</p>
+          <p style="margin-top: 10px;">Keuntungannya: ubah satu baris di style.css, seluruh halaman berubah sekaligus.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Web Client Development · P5 — CSS Basics Demo · Drestanto Muhammad Dyasputro, S.T., M.C.S.</p>
+  </footer>
+
+</body>
+</html>
